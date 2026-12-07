@@ -1,0 +1,133 @@
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-07'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-11'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-10'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-09'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-05'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-20'
+                    ORDER BY t.purchase_datetime ASC;
+Зробили такий запит на вибірку: 
+                    SELECT 
+                        t.ticket_id AS 'ID квитка',
+                        tr.train_number AS 'Потяг',
+                        tr.route_name AS 'Маршрут',
+                        cs.carriage_number AS 'Вагон',
+                        cs.carriage_class AS 'Клас',
+                        cs.seat_num AS 'Місце',
+                        p.full_name AS 'Пасажир',
+                        t.final_price AS 'Ціна (грн)',
+                        t.payment_method AS 'Оплата',
+                        TIME(t.purchase_datetime) AS 'Час покупки'
+                    FROM sold_train_tickets t
+                    JOIN trips tp ON t.trip_id = tp.trip_id
+                    JOIN trains tr ON tp.train_id = tr.train_id
+                    JOIN carriage_seats cs ON t.seat_id = cs.seat_id
+                    JOIN passengers p ON t.passenger_id = p.passenger_id
+                    WHERE DATE(t.purchase_datetime) = '2026-12-11'
+                    ORDER BY t.purchase_datetime ASC;
