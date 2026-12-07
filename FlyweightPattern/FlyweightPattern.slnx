@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FlyweightPattern/FlyweightPattern.csproj" Id="6b85befb-26c9-45e9-9f2c-0979a43a59f1" />
+  <Project Path="FlyweightPatternDLL/FlyweightPatternDLL.csproj" Id="2c01017c-e912-4b1d-9a12-d5d45a52c70a" />
+</Solution>
