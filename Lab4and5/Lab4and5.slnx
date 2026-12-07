@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BuilderDLL/BuilderDLL.csproj" />
+  <Project Path="Lab4and5/Lab4and5.csproj" />
+</Solution>

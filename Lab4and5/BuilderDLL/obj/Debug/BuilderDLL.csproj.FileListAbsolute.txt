@@ -1,0 +1,6 @@
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\bin\Debug\BuilderDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\bin\Debug\BuilderDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\obj\Debug\BuilderDLL.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\obj\Debug\BuilderDLL.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\obj\Debug\BuilderDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\BuilderDLL\obj\Debug\BuilderDLL.pdb

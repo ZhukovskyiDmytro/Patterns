@@ -1,0 +1,14 @@
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\bin\Debug\Lab4and5.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\bin\Debug\Lab4and5.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\bin\Debug\Lab4and5.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\bin\Debug\BuilderDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\bin\Debug\BuilderDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.Form2.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Lab4and5\Lab4and5\obj\Debug\Lab4and5.pdb
