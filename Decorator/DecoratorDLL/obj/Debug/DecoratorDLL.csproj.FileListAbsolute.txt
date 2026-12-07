@@ -1,0 +1,12 @@
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\bin\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\bin\Debug\DecoratorDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\obj\Debug\DecoratorDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\bin\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\DecoratorDLL\bin\Debug\DecoratorDLL.pdb

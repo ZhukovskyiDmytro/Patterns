@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Decorator/Decorator.csproj" Id="2d3ddfa6-0b6e-4d6f-9c17-15dfae50feeb" />
+  <Project Path="DecoratorDLL/DecoratorDLL.csproj" Id="c88f0173-d893-4c6e-8c2a-a401b5fd1d57" />
+</Solution>

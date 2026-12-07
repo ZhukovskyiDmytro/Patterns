@@ -1,0 +1,26 @@
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\bin\Debug\Decorator.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\bin\Debug\Decorator.exe
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\bin\Debug\Decorator.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\bin\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\bin\Debug\DecoratorDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.exe
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Діма О\Програми\Decorator\Decorator\obj\Debug\Decorator.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\bin\Debug\Decorator.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\bin\Debug\Decorator.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\bin\Debug\Decorator.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\bin\Debug\DecoratorDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\bin\Debug\DecoratorDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Decorator\Decorator\obj\Debug\Decorator.pdb
