@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adapter/Adapter.csproj" Id="668e4f0c-3282-4ce3-a8be-0896f4a19d83" />
+  <Project Path="AdapterDLL/AdapterDLL.csproj" Id="1774ec9f-e51b-485b-adc6-2f4b1917ff5a" />
+</Solution>

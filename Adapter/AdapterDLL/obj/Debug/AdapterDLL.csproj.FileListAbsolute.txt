@@ -1,0 +1,12 @@
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\bin\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\bin\Debug\AdapterDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\bin\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\bin\Debug\AdapterDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\AdapterDLL\obj\Debug\AdapterDLL.pdb

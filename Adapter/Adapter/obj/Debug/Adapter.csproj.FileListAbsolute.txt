@@ -1,0 +1,26 @@
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\bin\Debug\Adapter.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\bin\Debug\Adapter.exe
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\bin\Debug\Adapter.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\bin\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\bin\Debug\AdapterDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.exe
+D:\коледж\4 курс - І семестр\КПЗ\Практичні роботи\Замовлення\Єгор\Програми\Adapter\Adapter\obj\Debug\Adapter.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\bin\Debug\Adapter.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\bin\Debug\Adapter.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\bin\Debug\Adapter.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\bin\Debug\AdapterDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\bin\Debug\AdapterDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Adapter\Adapter\obj\Debug\Adapter.pdb
