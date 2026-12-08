@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Proxy/Proxy.csproj" />
+  <Project Path="ProxyDLL/ProxyDLL.csproj" />
+</Solution>

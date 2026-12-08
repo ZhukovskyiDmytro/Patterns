@@ -1,0 +1,14 @@
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\bin\Debug\Proxy.exe.config
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\bin\Debug\Proxy.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\bin\Debug\Proxy.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\bin\Debug\ProxyDLL.dll
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\bin\Debug\ProxyDLL.pdb
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.csproj.AssemblyReference.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.Form1.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.Form2.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.Properties.Resources.resources
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.csproj.GenerateResource.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.csproj.CoreCompileInputs.cache
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.csproj.Up2Date
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.exe
+D:\коледж\4 курс - І семестр\КПЗ\Діма\Програми\Proxy\Proxy\obj\Debug\Proxy.pdb
